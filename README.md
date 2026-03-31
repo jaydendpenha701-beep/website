@@ -1,0 +1,4 @@
+My Business Website 
+
+COPYWRITE !
+(DO NOT COPY THIS WEBSITE AT ALL !)
