@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infer Shop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Inter',sans-serif; }
+body { background:#000; color:#fff; overflow-x:hidden; scroll-behavior:smooth; }
+
+/* NAV */
+nav {
+  position:fixed;
+  width:100%;
+  top:0;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  background:rgba(0,0,0,0.5);
+  backdrop-filter:blur(20px);
+}
+
+.hero {
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1 {
+  font-size:55px;
+}
+
+.hero p {
+  color:#aaa;
+  margin-top:10px;
+}
+
+.btn {
+  margin-top:20px;
+  padding:14px 30px;
+  border-radius:30px;
+  border:none;
+  cursor:pointer;
+}
+
+.primary { background:#0ea5e9; }
+.secondary { background:#25D366; }
+
+/* SECTION */
+.section {
+  padding:100px 20px;
+  text-align:center;
+}
+
+/* CARDS */
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+  margin-top:40px;
+}
+
+.card {
+  background:rgba(255,255,255,0.05);
+  padding:30px;
+  border-radius:20px;
+}
+
+/* STATS */
+.stats {
+  display:flex;
+  justify-content:center;
+  gap:50px;
+  margin-top:30px;
+}
+
+.stat h3 {
+  font-size:35px;
+  color:#0ea5e9;
+}
+
+/* PRICE */
+.price-box {
+  margin-top:40px;
+  padding:50px;
+  border-radius:25px;
+  background:linear-gradient(135deg,#0ea5e9,#0369a1);
+}
+
+.price {
+  font-size:45px;
+}
+
+/* FOOTER */
+footer {
+  padding:30px;
+  text-align:center;
+  color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Infer Shop</h2>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Make Your Phone 2x Faster & Look Like iPhone 🚀</h1>
+  <p>Optimization • Gaming Boost • Premium UI Setup</p>
+
+  <button class="btn primary" onclick="pay()">Boost My Phone Now 🚀</button>
+  <button class="btn secondary" onclick="whatsapp()">Chat Before Paying</button>
+</div>
+
+<!-- PROOF -->
+<div class="section">
+  <h2>Real Results 🔥</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Before</h3>
+      <p>Laggy • Slow • Boring UI</p>
+    </div>
+
+    <div class="card">
+      <h3>After</h3>
+      <p>Smooth • Fast • Premium Look</p>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="section">
+  <h2>Trusted by Users</h2>
+
+  <div class="stats">
+    <div class="stat">
+      <h3>10+</h3>
+      <p>Customers</p>
+    </div>
+
+    <div class="stat">
+      <h3>2x</h3>
+      <p>Speed Boost</p>
+    </div>
+
+    <div class="stat">
+      <h3>100%</h3>
+      <p>Satisfaction</p>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div class="section">
+  <h2>What You Get</h2>
+
+  <div class="cards">
+    <div class="card">⚡ Faster Performance</div>
+    <div class="card">🎮 Smooth Gaming</div>
+    <div class="card">✨ Premium UI Setup</div>
+    <div class="card">🔒 Safe & Tested</div>
+  </div>
+</div>
+
+<!-- PRICING -->
+<div class="section">
+  <h2>Simple Pricing</h2>
+
+  <div class="price-box">
+    <p>Complete Phone Setup</p>
+    <div class="price">₹299</div>
+
+    <p style="color:yellow;">⚠️ Only 10 slots available today</p>
+
+    <button class="btn primary" onclick="pay()">Pay Now</button>
+    <button class="btn secondary" onclick="whatsapp()">Chat First</button>
+  </div>
+</div>
+
+<footer>
+  © 2026 Infer Shop
+</footer>
+
+<script>
+function pay(){
+  window.location.href = "pay.html";
+}
+
+function whatsapp(){
+  window.open("https://wa.me/91XXXXXXXXXX","_blank");
+}
+</script>
+
+</body>
+</html>

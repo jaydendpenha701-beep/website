@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pay - Infer Shop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  background:#000;
+  color:#fff;
+  font-family:Inter;
+  text-align:center;
+  padding:40px;
+}
+
+.box {
+  background:#111;
+  padding:40px;
+  border-radius:20px;
+  display:inline-block;
+}
+
+.price {
+  font-size:40px;
+  color:#0ea5e9;
+  margin:20px 0;
+}
+
+.qr {
+  width:200px;
+  margin:20px 0;
+}
+
+button {
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:#0ea5e9;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Infer Shop Payment</h1>
+
+<div class="box">
+  <p>Complete Phone Setup</p>
+  <div class="price">₹299</div>
+
+  <!-- YOUR QR -->
+  <img src="your-qr.png" class="qr">
+
+  <p>UPI ID: jaydendpenha@fam</p>
+
+  <button onclick="confirm()">I Have Paid</button>
+</div>
+
+<script>
+function confirm(){
+  window.location.href = "https://wa.me/91XXXXXXXXXX?text=I%20have%20paid%20₹299";
+}
+</script>
+
+</body>
+</html>
